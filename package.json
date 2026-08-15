@@ -1,0 +1,22 @@
+{
+  "name": "shopping-cart--",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.2.0"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.7.1",
+    "@reduxjs/toolkit": "^2.12.0",
+    "react-hook-form": "^7.85.0",
+    "react-redux": "^9.3.0",
+    "react-router-dom": "^7.18.2",
+    "zod": "^4.4.3"
+  }
+}
